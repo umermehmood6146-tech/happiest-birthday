@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Aliyaa ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="loader">
+    <h1>Loading Magic... ✨</h1>
+</div>
+
+<div id="petals"></div>
+
+<header>
+
+<button id="themeBtn">
+🌙
+</button>
+
+<h1 class="title">
+Happy Birthday
+</h1>
+
+<h2 class="name">
+Aliyaa 💖
+</h2>
+
+<p class="subtitle">
+A beautiful soul deserves the most beautiful celebration.
+</p>
+
+<a href="#birthday" class="btn">
+Celebrate 🎉
+</a>
+
+</header>
+
+<section id="birthday" class="glass">
+
+<h2>
+📅 Birthday
+</h2>
+
+<div class="birthday-card">
+
+<h1>
+4 July 2026
+</h1>
+
+<p>
+The world became brighter the day you were born.
+</p>
+
+</div>
+
+</section>
+
+<section class="gallery glass">
+
+<h2>
+📷 Our Beautiful Memories
+</h2>
+
+<div class="photos">
+
+<img src="images/photo1.jpg">
+
+<img src="images/photo2.jpg">
+
+<img src="images/photo3.jpg">
+
+<img src="images/photo4.jpg">
+
+</div>
+
+</section>
+
+<section class="glass">
+
+<h2>
+💌 A Letter For You
+</h2>
+
+<div class="message">
+
+<p>
+
+Write your beautiful birthday message here ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<section class="glass timeline">
+
+<h2>
+✨ Beautiful Memories
+</h2>
+
+<div class="timeline-item">
+
+<h3>
+First Smile 😊
+</h3>
+
+<p>
+Add your memory here.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>
+Favorite Moment 🌸
+</h3>
+
+<p>
+Add another memory.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>
+A Memory I'll Always Keep ❤️
+</h3>
+
+<p>
+Your own story...
+</p>
+
+</div>
+
+</section>
+
+<section class="glass">
+
+<h2>
+🎁 Surprise For You
+</h2>
+
+<button id="giftBtn">
+
+Open Your Gift 🎁
+
+</button>
+
+<div id="surprise">
+
+<h1>
+You Make Every Day More Beautiful 💖
+
+</h1>
+
+<p>
+
+Happy Birthday Aliyaa 🌸
+
+</p>
+
+</div>
+
+</section>
+
+<section class="glass cake-section">
+
+<h2>
+🎂 Make A Wish
+</h2>
+
+<div class="cake">
+
+<div class="candles">
+
+<div class="candle"></div>
+
+<div class="candle"></div>
+
+<div class="candle"></div>
+
+</div>
+
+<div class="layer one"></div>
+
+<div class="layer two"></div>
+
+<div class="layer three"></div>
+
+</div>
+
+<button id="blow">
+
+Blow Out Candles 🕯️
+
+</button>
+
+</section>
+
+<footer>
+
+<h2>
+
+Made with ❤️ by Umer
+
+</h2>
+
+</footer>
+
+<audio id="music" loop>
+
+<source src="music/happybirthday.mp3" type="audio/mp3">
+
+</audio>
+
+<button id="musicBtn">
+
+🎵
+
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
